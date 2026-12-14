@@ -7,7 +7,7 @@ gem "rails", "~> 8.1.4"
 gem "propshaft"
 
 # PostgreSQL
-gem "pg", "~> 1.1"
+gem "pg", "~> 1.7"
 
 # Web server
 gem "puma", ">= 5.0"
